@@ -1,0 +1,7 @@
+{
+  "id": "LIC-TEST-001",
+  "issued": "2025-01-01T00:00:00Z",
+  "expiry": "2026-12-31T23:59:59Z",
+  "fingerprint": "demo-host-uuid-Zubaydullos-MacBook-Pro.local",
+  "features": ["full"]
+}
